@@ -94,4 +94,4 @@ USDT Market Share % = DIVIDE ( [USDT Mkt], [All Stable Mkt] )
 
 ## Tools
 
-Power BI, DAX, Power Query, Python, Excel, AI assistance (Claude).
+Power BI, DAX, Power Query, Python, Excel.
